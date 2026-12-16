@@ -1,0 +1,26 @@
+{
+    "statistics": {
+        "total_events": 10,
+        "failed_logins": 7,
+        "unique_source_ips": 3,
+        "alerts_generated": 2
+    },
+    "alerts": [
+        {
+            "timestamp": "Multiple events",
+            "source_ip": "203.0.113.25",
+            "event_type": "Repeated failed logins",
+            "severity": "High",
+            "evidence": "5 failed login attempts in the analysed log",
+            "recommended_action": "Review the source, verify account activity and consider rate limiting."
+        },
+        {
+            "timestamp": "2026-12-16T09:04:00Z",
+            "source_ip": "203.0.113.25",
+            "event_type": "Successful login after repeated failures",
+            "severity": "Medium",
+            "evidence": "5 earlier failed login attempts from this IP, followed by a successful login",
+            "recommended_action": "Verify the login with the account owner and review authentication history."
+        }
+    ]
+}

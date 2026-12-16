@@ -1,0 +1,16 @@
+SECURITY LOG ANALYSIS SUMMARY
+================================
+Total valid events: 10
+Failed login events: 7
+Unique source IPs: 3
+Alerts generated: 2
+Invalid lines skipped: 0
+
+1. [High] Repeated failed logins
+   Source IP: 203.0.113.25
+   Evidence: 5 failed login attempts in the analysed log
+   Suggested action: Review the source, verify account activity and consider rate limiting.
+2. [Medium] Successful login after repeated failures
+   Source IP: 203.0.113.25
+   Evidence: 5 earlier failed login attempts from this IP, followed by a successful login
+   Suggested action: Verify the login with the account owner and review authentication history.

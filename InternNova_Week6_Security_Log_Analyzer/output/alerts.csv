@@ -1,0 +1,3 @@
+timestamp,source_ip,event_type,severity,evidence,recommended_action
+Multiple events,203.0.113.25,Repeated failed logins,High,5 failed login attempts in the analysed log,"Review the source, verify account activity and consider rate limiting."
+2026-12-16T09:04:00Z,203.0.113.25,Successful login after repeated failures,Medium,"5 earlier failed login attempts from this IP, followed by a successful login",Verify the login with the account owner and review authentication history.
